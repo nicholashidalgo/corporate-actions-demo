@@ -244,7 +244,6 @@
 **Decision:** Use MySQL 8
 
 **Rationale:**
-- Aligns with JD requirement (MYSQL experience)
 - JSON support for flexible event payloads
 - Excellent performance for OLTP workloads
 - Widely supported in cloud providers
