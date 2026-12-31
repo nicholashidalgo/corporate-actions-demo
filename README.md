@@ -1,6 +1,6 @@
 # Corporate Action Processing Demo
 
-Real-time corporate action event processing system demonstrating modern cloud-native architecture for financial services.
+A demonstration of corporate action event processing. It runs locally with sample events and is not a production system. Ticker symbols are examples only.
 
 ## Architecture
 
@@ -8,7 +8,7 @@ Real-time corporate action event processing system demonstrating modern cloud-na
 - **Data Layer**: MySQL 8 for event persistence with proper indexing
 - **Processing Layer**: Async event processor with retry logic
 - **Presentation Layer**: React dashboard with real-time metrics
-- **Infrastructure**: Docker Compose for local, Kubernetes manifests for production
+- **Infrastructure**: Docker Compose for local, example Kubernetes manifests
 
 ## Tech Stack
 
@@ -54,28 +54,6 @@ curl http://localhost:8000/api/v1/metrics
 docker-compose down
 ```
 
-## Demo Script
-
-### Introduction (1 min)
-"I've built a corporate action processing system that demonstrates how I'd modernize legacy mainframe systems using cloud-native architecture."
-
-### Live Demo (3 min)
-1. Show API documentation at /docs
-2. Create a dividend event via API
-3. Show event appears in dashboard with status progression
-4. Create a stock split event
-5. Show metrics aggregation in real-time
-
-### Technical Deep Dive (2 min)
-1. Explain event-driven architecture
-2. Show resilience patterns (retry, idempotency)
-3. Discuss scaling strategy with Kubernetes
-4. Walk through compliance hooks (audit logs, immutability)
-
-### Product Roadmap (2 min)
-1. Show JIRA-style backlog
-2. Discuss prioritization framework
-3. Explain next 3 sprints of features
 
 ## Project Structure
 
@@ -133,6 +111,8 @@ corporate-actions-demo/
 
 ## Compliance Considerations
 
+Design goals. The items in sprints 2 to 4 above are not built.
+
 - **Audit Trail**: Every event mutation logged with timestamp and user
 - **Data Retention**: 7-year retention policy configurable
 - **Immutability**: Events cannot be deleted, only marked cancelled
@@ -167,31 +147,7 @@ Key production considerations:
 - Ingress with TLS termination
 - Persistent volume claims for logs
 
-## Questions to Prepare For
-
-1. **How would you handle 10x traffic spike?**
-   - Horizontal scaling with K8s HPA
-   - Database read replicas
-   - Redis cache for hot data
-   - Rate limiting at API gateway
-
-2. **What about data consistency?**
-   - Database transactions with proper isolation
-   - Idempotency keys
-   - Event sourcing for audit trail
-
-3. **How do you ensure compliance?**
-   - Immutable audit logs
-   - Data encryption
-   - Access control
-   - Regular security audits
-
-4. **What's the migration strategy from mainframe?**
-   - Parallel run period
-   - Data reconciliation
-   - Gradual traffic shift
-   - Rollback plan
 
 ## License
 
-Demo project for interview purposes.
+No license is granted yet. The data is synthetic.

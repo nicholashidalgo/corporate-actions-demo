@@ -1,4 +1,4 @@
-# Quick Start Guide - Mac Mini Deployment
+# Quick Start Guide
 
 ## Prerequisites
 
@@ -102,28 +102,12 @@ curl http://localhost:3000
 # Try accessing from browser: http://localhost:3000
 ```
 
-## Demo Day Checklist
-
-The morning of your interview:
-
-1. Start services: `./scripts/deploy.sh`
-2. Verify access: Open http://localhost:3000 in browser
-3. Create test event to confirm everything works
-4. Clear test data: `docker-compose down -v && ./scripts/deploy.sh`
-5. Review `DEMO_GUIDE.md` for talking points
-6. Open browser tabs:
-   - http://localhost:3000 (dashboard)
-   - http://localhost:8000/docs (API docs)
-   - `roadmap/PRODUCT_ROADMAP.md` in text editor
-7. Have VS Code open with project
-8. You're ready!
 
 ## Project Structure
 
 ```
 corporate-actions-demo/
 ├── README.md              # Project overview
-├── DEMO_GUIDE.md         # Complete demo script with timing
 ├── docker-compose.yml    # Service orchestration
 ├── backend/              # FastAPI application
 │   ├── app/
@@ -146,12 +130,3 @@ corporate-actions-demo/
     ├── deploy.sh
     └── create-sample-data.sh
 ```
-
-## Support
-
-If you encounter issues:
-1. Check `DEMO_GUIDE.md` for recovery scenarios
-2. Review service logs: `docker-compose logs [service]`
-3. Restart fresh: `docker-compose down -v && ./scripts/deploy.sh`
-
-**You've got this! The demo is solid and you're well-prepared.**

@@ -1,8 +1,6 @@
 # Corporate Action Processing System
 ## Product Roadmap & JIRA-Style Backlog
 
-**Demo for Director, IT Product Management Interview**
-
 ---
 
 ## Sprint 1: MVP (Current - Demo Ready)
